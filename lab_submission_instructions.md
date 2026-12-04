@@ -16,9 +16,11 @@
 
 | **Details**                                                                                                                           | **Comment** |
 |:--------------------------------------------------------------------------------------------------------------------------------------|:------------|
-| **Student ID**                                                                                                                        |             |
-| **Name**                                                                                                                              |             |
-| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** |             |
+| **Student ID:166389**                                                                                                                        |             |
+| **Name:Jerry Mwatika**                                                                                                                              |             |
+| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?.I contributed to setting up and organizing the group's GitHub repository and managing the project files. I also assisted with integrating the previously trained machine learning models into the project and ensuring that the necessary model artifacts were available for the API.
+
+** |             |
 
 **Member 3:**
 
