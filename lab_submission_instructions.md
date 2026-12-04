@@ -20,8 +20,8 @@ Through this lab, I learned how to serve trained machine learning models using a
 
 | **Details**                                                                                                                           | **Comment** |
 |:--------------------------------------------------------------------------------------------------------------------------------------|:------------|
-| **Student ID**                                                                                                                        |    166389         |
-| **Name**                                                                                                                              |     Jerry Mwatika        |
+| **Student ID**                                                                                                                        |             |
+| **Name**                                                                                                                              |             |
 | **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** |             |
 
 **Member 3:**
