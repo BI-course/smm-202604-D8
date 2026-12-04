@@ -20,9 +20,9 @@ Through this lab, I learned how to serve trained machine learning models using a
 
 | **Details**                                                                                                                           | **Comment** |
 |:--------------------------------------------------------------------------------------------------------------------------------------|:------------|
-| **Student ID**                                                                                                                        |             |
-| **Name**                                                                                                                              |             |
-| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** |             |
+| **Student ID**                                                                                                                        |        166389     |
+| **Name**                                                                                                                              |     Jerry Mwatika        |
+| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** |        I contributed to the initial setup and organisation of the GitHub repository, including committing the initial project files and establishing the foundation for collaborative development.I learned how to organise machine learning projects, manage source code using Git and GitHub, and collaborate effectively on machine learning deployment projects.     |
 
 **Member 3:**
 
@@ -30,7 +30,7 @@ Through this lab, I learned how to serve trained machine learning models using a
 |:--------------------------------------------------------------------------------------------------------------------------------------|:------------|
 | **Student ID**                                                                                                                        |  169177           |
 | **Name**                                                                                                                              |  Russel Jamie           |
-| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** |             |
+| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** |   I contributed to the containerization and testing of the Flask API using Docker, Gunicorn and Nginx. My responsibilities focused on the containerized deployment environment and testing the functionality of the machine learning API endpoints.The lab helped me to learn how to containerise machine learning applications, use Gunicorn as a WSGI server, configure Nginx as a reverse proxy, and test REST API endpoints to verify application functionality.     |
 
 **Member 4:**
 
